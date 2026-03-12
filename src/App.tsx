@@ -84,25 +84,27 @@ function App() {
             prev.score > curr.score ? prev : curr
           );
 
-          switch (result.name) {
-            case 'victory':
-              setEmoji('✌🏻');
-              break;
-            case 'thumbs_up':
-              setEmoji('👍🏻');
-              break;
-            case 'one_finger_up':
-              setEmoji('➕');
-              break;
-            case 'heart':
-              setEmoji('♥️');
-              break;
-            case 'thumbs_down':
-              setEmoji('👎🏻');
-              break;
-            default:
-              setEmoji('');
-          }
+          setTimeout(() => {
+            switch (result.name) {
+              case 'victory':
+                setEmoji('✌🏻');
+                break;
+              case 'thumbs_up':
+                setEmoji('👍🏻');
+                break;
+              case 'one_finger_up':
+                setEmoji('➕');
+                break;
+              case 'heart':
+                setEmoji('♥️');
+                break;
+              case 'thumbs_down':
+                setEmoji('👎🏻');
+                break;
+              default:
+                setEmoji('');
+            }
+          }, 100);
         } else {
           setEmoji('');
         }
